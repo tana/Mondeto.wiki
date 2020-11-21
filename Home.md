@@ -1,2 +1,3 @@
-Welcome to the Mondeto wiki!
-
+# Mondeto documentation
+## User manual
+- [Command line arguments](Command-line-arguments)
