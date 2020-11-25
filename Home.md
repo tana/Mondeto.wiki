@@ -1,3 +1,4 @@
 # Mondeto documentation
 ## User manual
-- [Command line arguments](Command-line-arguments)
+- [Controls](https://github.com/tana/Mondeto/wiki/Controls)
+- [Command line arguments](https://github.com/tana/Mondeto/wiki/Command-line-arguments)
