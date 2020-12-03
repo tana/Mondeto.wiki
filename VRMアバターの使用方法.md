@@ -9,6 +9,7 @@ VRMアバターを使用する際は、Mondeto起動時の画面で
 3. **表示されたライセンス情報を読んで**
 
 からStartボタンを押してください。
+
 ![1. Enter path to VRM file. 2. Press Set button. 3. Read license information.](imgs/vrm_usage.png)
 
 ## ⚠️ 注意 ⚠️
