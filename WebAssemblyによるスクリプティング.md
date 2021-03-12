@@ -49,6 +49,8 @@ WebAssemblyやAssemblyScriptでは変数の型は事前に決まっている必�
 そのためMondeto APIでは、フィールドの値は**Value ID**を介して扱います（フィールドに関しては[こちら](https://github.com/tana/Mondeto/wiki/%E5%9F%BA%E6%9C%AC%E7%9A%84%E3%81%AA%E6%A6%82%E5%BF%B5#%E3%82%AA%E3%83%96%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E3%81%A8%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB%E3%83%89)を参照）。
 Value IDは32ビット符号なし整数（AssemblyScriptの`u32`型）で表されています。
 
+⚠️注意：Value IDは、`init`や`update`などの関数がMondetoコアから呼ばれるたびに新しく割り振られます。ですのでグローバル変数などには保存しないでください。
+
 オブジェクトのフィールドは次の関数で操作できます。
 - [`getField(name: string): i64`](https://luftmensch.info/Mondeto/as-lib/docs/modules/_wrapper_.html#getfield)
   - `name`で指定されたフィールドの値のValue IDを取得します。
