@@ -11,8 +11,6 @@ Change first person / third person view | F
 Microphone On / Off | M
 Respawn at (x,y,z)=(0,0,0) | Z
 
-**Note:** Mouse drag only works in third person view mode.
-
 ## Oculus Touch controller
 Action | Button or Joystick
 --- | ---
